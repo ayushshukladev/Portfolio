@@ -1,0 +1,299 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-obsidian: #04060d;
+  --color-navy-deep: #070c1b;
+  --color-navy-surface: #0b132b;
+  --color-navy-elevated: #111b3a;
+
+  --color-cream-base: #f3efe7;
+  --color-cream-surface: #faf7f2;
+  --color-cream-card: #ffffff;
+
+  --color-neon-cyan: #00d4ff;
+  --color-electric-blue: #3b82f6;
+  --color-indigo-glow: #6366f1;
+  --color-neon-purple: #a855f7;
+
+  --font-sans: var(--font-inter), "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-space-grotesk), "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Default / Dark theme tokens (Black + Deep Navy + Cyan/Blue/Purple Neon) */
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg-page: #04060d;
+  --bg-secondary: #070c1b;
+  --bg-surface: rgba(11, 19, 43, 0.62);
+  --bg-surface-solid: #0b132b;
+  --bg-card-paper: linear-gradient(145deg, rgba(13, 22, 48, 0.94), rgba(8, 13, 30, 0.94));
+  --card-back-plate: linear-gradient(120deg, #00d4ff 0%, #3b82f6 52%, #a855f7 100%);
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  --text-invert: #04060d;
+  --border-hairline: rgba(148, 163, 184, 0.16);
+  --border-strong: rgba(0, 212, 255, 0.34);
+  --pill-bg: #f1f5f9;
+  --pill-fg: #04060d;
+  --pill-icon-bg: #04060d;
+  --pill-icon-fg: #00d4ff;
+  --cta-secondary-bg: rgba(15, 23, 42, 0.55);
+  --cta-secondary-hover: rgba(0, 212, 255, 0.12);
+  --badge-float-bg: rgba(7, 12, 27, 0.88);
+  --badge-float-fg: #f1f5f9;
+  --badge-float-border: rgba(0, 212, 255, 0.4);
+  --status-dot: #00d4ff;
+  --accent-cyan: #00d4ff;
+  --accent-blue: #3b82f6;
+  --accent-purple: #a855f7;
+  --gradient-accent: linear-gradient(120deg, #00d4ff 0%, #3b82f6 48%, #a855f7 100%);
+  --hero-texture:
+    radial-gradient(ellipse 75% 55% at 14% 12%, rgba(0, 212, 255, 0.12), transparent 62%),
+    radial-gradient(ellipse 68% 54% at 86% 24%, rgba(168, 85, 247, 0.14), transparent 64%),
+    linear-gradient(rgba(56, 189, 248, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(56, 189, 248, 0.04) 1px, transparent 1px),
+    linear-gradient(180deg, #04060d 0%, #070c1b 58%, #04060d 100%);
+  --hero-texture-size: 100% 100%, 100% 100%, 56px 56px, 56px 56px, 100% 100%;
+  --portrait-shadow: 0 30px 90px -25px rgba(0, 212, 255, 0.35);
+  --card-shadow: 0 28px 64px -26px rgba(0, 0, 0, 0.8), 0 0 32px -12px rgba(0, 212, 255, 0.25);
+  --spiral-ring: linear-gradient(180deg, #cbd5e1 0%, #38bdf8 55%, #0f172a 100%);
+}
+
+/* Cream editorial theme tokens (matching the light reference aesthetic) */
+[data-theme="cream"] {
+  color-scheme: light;
+  --bg-page: #f2ede5;
+  --bg-secondary: #ebe4d9;
+  --bg-surface: rgba(255, 253, 249, 0.72);
+  --bg-surface-solid: #faf7f2;
+  --bg-card-paper: #fdfcf9;
+  --card-back-plate: #111111;
+  --text-primary: #141414;
+  --text-secondary: #5c564f;
+  --text-muted: #7a7268;
+  --text-invert: #faf7f2;
+  --border-hairline: rgba(20, 20, 20, 0.12);
+  --border-strong: rgba(20, 20, 20, 0.28);
+  --pill-bg: #141414;
+  --pill-fg: #faf7f2;
+  --pill-icon-bg: #faf7f2;
+  --pill-icon-fg: #141414;
+  --cta-secondary-bg: rgba(20, 20, 20, 0.04);
+  --cta-secondary-hover: rgba(20, 20, 20, 0.09);
+  --badge-float-bg: rgba(20, 20, 20, 0.9);
+  --badge-float-fg: #faf7f2;
+  --badge-float-border: rgba(255, 255, 255, 0.16);
+  --status-dot: #6b645c;
+  --accent-cyan: #0284c7;
+  --accent-blue: #2563eb;
+  --accent-purple: #7c3aed;
+  --gradient-accent: linear-gradient(120deg, #141414 0%, #3b82f6 58%, #7c3aed 100%);
+  --hero-texture:
+    repeating-linear-gradient(180deg,
+      rgba(20, 20, 20, 0.022) 0px,
+      rgba(20, 20, 20, 0.022) 1px,
+      transparent 1px,
+      transparent 6px),
+    radial-gradient(ellipse 70% 50% at 85% 20%, rgba(255, 255, 255, 0.55), transparent 65%),
+    linear-gradient(180deg, #f4efe8 0%, #efe9df 100%);
+  --hero-texture-size: 100% 100%, 100% 100%, 100% 100%;
+  --portrait-shadow: 0 28px 65px -24px rgba(20, 20, 20, 0.34);
+  --card-shadow: 0 26px 50px -22px rgba(20, 20, 20, 0.24);
+  --spiral-ring: linear-gradient(180deg, #737373 0%, #f5f5f4 45%, #525252 100%);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-page);
+  overflow-x: clip;
+}
+
+body {
+  min-height: 100vh;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+  transition: background-color 0.45s cubic-bezier(0.22, 1, 0.36, 1), color 0.35s ease;
+}
+
+.hero-canvas-surface {
+  background-image: var(--hero-texture);
+  background-size: var(--hero-texture-size);
+  transition: background-image 0.45s ease, background-color 0.45s ease;
+}
+
+.hero-ambient-glow {
+  opacity: 0.32;
+  transition: opacity 0.45s ease;
+}
+
+[data-theme="cream"] .hero-ambient-glow {
+  opacity: 0.07;
+}
+
+/* Accessible focus indicator */
+:focus-visible {
+  outline: 2px solid var(--accent-cyan);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* Selection styling */
+::selection {
+  background: rgba(0, 212, 255, 0.24);
+  color: inherit;
+}
+
+/* Reusable theme-aware glass panel */
+.glass-panel {
+  background: var(--bg-surface);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--border-hairline);
+}
+
+.glow-border {
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--card-shadow);
+}
+
+.text-gradient-accent {
+  background: var(--gradient-accent);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Spiral flip role card theme-aware styles */
+.role-card-front {
+  background: var(--bg-card-paper);
+  border: 1px solid var(--border-hairline);
+  box-shadow: var(--card-shadow);
+}
+
+.role-card-backplate {
+  background: var(--card-back-plate);
+}
+
+.spiral-ring {
+  background: var(--spiral-ring);
+}
+
+/* Portrait framing transitions smoothly between Cream and Black modes */
+[data-theme="cream"] .hero-portrait-frame {
+  border-top-left-radius: 2.25rem;
+  border-top-right-radius: 2.25rem;
+  border: 1px solid rgba(20, 20, 20, 0.14);
+  border-bottom: none;
+  box-shadow: var(--portrait-shadow);
+  background: #141414;
+}
+
+[data-theme="cream"] .hero-portrait-img {
+  filter: grayscale(100%) contrast(1.06) brightness(1.03);
+  transition: filter 0.55s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+[data-theme="cream"] .hero-portrait-frame:hover .hero-portrait-img {
+  filter: grayscale(0%) contrast(1.03) brightness(1.02);
+  transform: scale(1.025);
+}
+
+[data-theme="dark"] .hero-portrait-frame {
+  border-top-left-radius: 2.25rem;
+  border-top-right-radius: 2.25rem;
+  border: 1px solid rgba(0, 212, 255, 0.28);
+  border-bottom: none;
+  box-shadow: var(--portrait-shadow);
+  background: radial-gradient(circle at 50% 35%, rgba(0, 212, 255, 0.18), rgba(4, 6, 13, 0.96) 72%);
+}
+
+[data-theme="dark"] .hero-portrait-img {
+  filter: contrast(1.05) saturate(1.06);
+  transition: filter 0.55s ease, transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+[data-theme="dark"] .hero-portrait-frame:hover .hero-portrait-img {
+  filter: contrast(1.08) saturate(1.12);
+  transform: scale(1.025);
+}
+
+.notebook-title {
+  font-family: "Manrope", sans-serif;
+  white-space: nowrap;
+  width: 100%;
+  text-align: left;
+  font-size: clamp(22px, 3vw, 48px);
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  overflow: hidden;
+  text-overflow: clip;
+}
+
+.notebook-card {
+  width: fit-content;
+  max-width: 100%;
+  min-height: 115px;
+  padding: 20px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Respect user motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-page);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, rgba(0, 212, 255, 0.5), rgba(168, 85, 247, 0.5));
+  border-radius: 9999px;
+}
+
+.projects-grid {
+  background-image:
+    linear-gradient(rgba(56, 189, 248, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(56, 189, 248, 0.045) 1px, transparent 1px);
+  background-size: 72px 72px;
+  mask-image: linear-gradient(to bottom, transparent 0%, black 18%, black 82%, transparent 100%);
+}
+
+.projects-card-glow {
+  background:
+    linear-gradient(135deg, rgba(34, 211, 238, 0.82), rgba(59, 130, 246, 0.58), rgba(168, 85, 247, 0.62));
+  box-shadow:
+    inset 0 0 28px rgba(34, 211, 238, 0.14),
+    0 0 34px rgba(59, 130, 246, 0.16);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .projects-card-glow {
+    transition: none;
+  }
+}
