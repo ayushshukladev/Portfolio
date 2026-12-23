@@ -50,22 +50,22 @@ export async function POST(request) {
 
     const details = mode === "inquiry"
       ? [
-          ["Inquiry type", body.opportunity],
-          ["Project / job title", body.title],
-          ["Description", body.description],
-          ["Responsibilities", body.responsibilities],
-          ["Technologies", body.technologies],
-          ["Timeline", body.timeline],
-          ["Budget", body.budget],
-          ["Collaboration", body.collaboration],
-          ["Organization", body.organization],
-          ["Company website", body.companyWebsite],
-          ["Additional message", body.message],
-        ]
+        ["Inquiry type", body.opportunity],
+        ["Project / job title", body.title],
+        ["Description", body.description],
+        ["Responsibilities", body.responsibilities],
+        ["Technologies", body.technologies],
+        ["Timeline", body.timeline],
+        ["Budget", body.budget],
+        ["Collaboration", body.collaboration],
+        ["Organization", body.organization],
+        ["Company website", body.companyWebsite],
+        ["Additional message", body.message],
+      ]
       : [
-          ["Subject", body.subject],
-          ["Message", body.message],
-        ];
+        ["Subject", body.subject],
+        ["Message", body.message],
+      ];
 
     const text = details
       .map(([label, value]) => `${label}: ${clean(value, 3000) || "Not provided"}`)

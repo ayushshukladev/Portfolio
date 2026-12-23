@@ -13,7 +13,6 @@ export const profile = {
   portraitAlt: "Portrait of Ayush Shukla wearing glasses and a dark suit",
   githubUrl: "https://github.com/ayushshukladev",
   githubHandle: "github.com/ayushshukladev",
-  // Replace these placeholders with your real URLs when ready
   email: "informayush321@gmail.com",
   linkedinUrl: "https://www.linkedin.com/in/ayush-shukla-57750a28b/",
   resumeUrl: "#contact",
