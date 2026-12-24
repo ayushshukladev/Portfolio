@@ -155,10 +155,8 @@ http://localhost:3000
 ## 📬 Connect With Me
 
 - **GitHub:** [@ayushshukladev](https://github.com/ayushshukladev)
-- **LinkedIn:** [Add Your LinkedIn URL](YOUR_LINKEDIN_URL)
-- **LeetCode:** [Add Your LeetCode Profile](YOUR_LEETCODE_URL)
-- **Portfolio:** [Visit My Website](YOUR_PORTFOLIO_URL)
-- **Email:** [Add Your Professional Email](YOUR_EMAIL)
+- **LinkedIn:** https://www.linkedin.com/in/ayush-shukla-57750a28b/
+- **LeetCode:**https://leetcode.com/u/ayushshukladev/
 
 ---
 
