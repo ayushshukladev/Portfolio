@@ -1,0 +1,5 @@
+[build.environment]
+  # CONTACT_TO_EMAIL is the address shown publicly in the contact section and
+  # footer (src/data/profile.js), so finding it in the build output is expected.
+  # Every other secret variable, including RESEND_API_KEY, is still scanned.
+  SECRETS_SCAN_OMIT_KEYS = "CONTACT_TO_EMAIL"
