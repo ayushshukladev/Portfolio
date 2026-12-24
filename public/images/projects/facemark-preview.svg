@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050916"/><stop offset="1" stop-color="#0d1733"/></linearGradient><radialGradient id="cam"><stop stop-color="#22d3ee" stop-opacity=".22"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient></defs>
+  <rect width="1200" height="760" fill="url(#bg)"/>
+  <rect x="30" y="30" width="1140" height="700" rx="26" fill="#0a1022" stroke="#22d3ee" stroke-opacity=".22"/>
+  <rect x="30" y="30" width="190" height="700" rx="26" fill="#070c1b"/>
+  <text x="58" y="88" fill="#f8fafc" font-family="Arial" font-size="24" font-weight="700">Face<tspan fill="#22d3ee">Mark</tspan></text>
+  <g fill="#64748b" font-family="Arial" font-size="15"><text x="58" y="165" fill="#22d3ee">Overview</text><text x="58" y="215">Recognition</text><text x="58" y="265">Students</text><text x="58" y="315">Attendance</text><text x="58" y="365">Reports</text></g>
+  <text x="255" y="82" fill="#f8fafc" font-family="Arial" font-size="27" font-weight="700">Live Attendance</text>
+  <text x="255" y="108" fill="#64748b" font-family="Arial" font-size="14">Camera recognition workspace</text>
+  <g>
+    <rect x="255" y="140" width="220" height="92" rx="16" fill="#101934" stroke="#fff" stroke-opacity=".08"/><text x="278" y="171" fill="#94a3b8" font-family="Arial" font-size="13">Present Today</text><text x="278" y="211" fill="#22d3ee" font-family="Arial" font-size="32" font-weight="700">246</text>
+    <rect x="495" y="140" width="220" height="92" rx="16" fill="#101934" stroke="#fff" stroke-opacity=".08"/><text x="518" y="171" fill="#94a3b8" font-family="Arial" font-size="13">Recognized</text><text x="518" y="211" fill="#60a5fa" font-family="Arial" font-size="32" font-weight="700">98.2%</text>
+    <rect x="735" y="140" width="220" height="92" rx="16" fill="#101934" stroke="#fff" stroke-opacity=".08"/><text x="758" y="171" fill="#94a3b8" font-family="Arial" font-size="13">Late</text><text x="758" y="211" fill="#fbbf24" font-family="Arial" font-size="32" font-weight="700">14</text>
+  </g>
+  <rect x="255" y="260" width="700" height="330" rx="22" fill="#080d1d" stroke="#22d3ee" stroke-opacity=".25"/>
+  <rect x="280" y="285" width="425" height="280" rx="18" fill="#11182d"/>
+  <rect x="280" y="285" width="425" height="280" rx="18" fill="url(#cam)"/>
+  <ellipse cx="492" cy="404" rx="78" ry="96" fill="#334155" opacity=".75"/>
+  <ellipse cx="492" cy="386" rx="56" ry="66" fill="#94a3b8" opacity=".55"/>
+  <path d="M435 442q57 58 114 0" fill="#64748b" opacity=".55"/>
+  <rect x="380" y="330" width="224" height="190" rx="112" fill="none" stroke="#22d3ee" stroke-width="3" stroke-dasharray="18 12" opacity=".9"/>
+  <circle cx="380" cy="330" r="5" fill="#22d3ee"/><circle cx="604" cy="520" r="5" fill="#22d3ee"/>
+  <rect x="730" y="285" width="200" height="280" rx="18" fill="#10182d"/>
+  <text x="754" y="319" fill="#94a3b8" font-family="Arial" font-size="13">Identification</text>
+  <circle cx="830" cy="383" r="38" fill="#334155"/><circle cx="830" cy="376" r="27" fill="#94a3b8"/>
+  <text x="773" y="447" fill="#f8fafc" font-family="Arial" font-size="18" font-weight="700">A. Sharma</text>
+  <text x="786" y="472" fill="#64748b" font-family="Arial" font-size="13">ID ST-1042</text>
+  <rect x="754" y="490" width="152" height="38" rx="19" fill="#22c55e" opacity=".16"/><text x="781" y="514" fill="#86efac" font-family="Arial" font-size="13" font-weight="700">● Present</text>
+  <rect x="255" y="615" width="700" height="76" rx="18" fill="#10182d" stroke="#fff" stroke-opacity=".08"/>
+  <text x="280" y="649" fill="#94a3b8" font-family="Arial" font-size="13">Recent attendance records</text>
+  <g fill="#e2e8f0" font-family="Arial" font-size="13"><text x="280" y="676">A. Sharma  ·  ST-1042</text><text x="590" y="676">10:04 AM</text><text x="790" y="676" fill="#86efac">Verified</text></g>
+</svg>

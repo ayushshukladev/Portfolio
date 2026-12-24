@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#070b18"/><stop offset="1" stop-color="#10182f"/></linearGradient><linearGradient id="bar" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#3b82f6"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>
+  <rect width="1200" height="760" fill="url(#bg)"/>
+  <rect x="35" y="35" width="1130" height="690" rx="26" fill="#0b1226" stroke="#22d3ee" stroke-opacity=".18"/>
+  <rect x="35" y="35" width="210" height="690" rx="26" fill="#090e20"/>
+  <text x="70" y="92" fill="#f8fafc" font-family="Arial" font-size="24" font-weight="700">EDU<span fill="#22d3ee">AI</span></text>
+  <g fill="#64748b" font-family="Arial" font-size="16"><text x="70" y="180">Overview</text><text x="70" y="235">Students</text><text x="70" y="290" fill="#22d3ee">Analytics</text><text x="70" y="345">Predictions</text><text x="70" y="400">Reports</text></g>
+  <text x="285" y="88" fill="#f8fafc" font-family="Arial" font-size="28" font-weight="700">Performance Analytics</text>
+  <text x="285" y="118" fill="#64748b" font-family="Arial" font-size="15">Student outcome intelligence · Fall semester</text>
+  <g>
+    <rect x="285" y="150" width="258" height="120" rx="18" fill="#11192f" stroke="#fff" stroke-opacity=".08"/>
+    <text x="310" y="185" fill="#94a3b8" font-family="Arial" font-size="14">Average Score</text><text x="310" y="237" fill="#f8fafc" font-family="Arial" font-size="38" font-weight="700">84.6%</text>
+    <rect x="560" y="150" width="258" height="120" rx="18" fill="#11192f" stroke="#fff" stroke-opacity=".08"/>
+    <text x="585" y="185" fill="#94a3b8" font-family="Arial" font-size="14">At-risk Students</text><text x="585" y="237" fill="#fbbf24" font-family="Arial" font-size="38" font-weight="700">12</text>
+    <rect x="835" y="150" width="295" height="120" rx="18" fill="#11192f" stroke="#fff" stroke-opacity=".08"/>
+    <text x="860" y="185" fill="#94a3b8" font-family="Arial" font-size="14">Prediction Accuracy</text><text x="860" y="237" fill="#22d3ee" font-family="Arial" font-size="38" font-weight="700">92.4%</text>
+  </g>
+  <rect x="285" y="305" width="545" height="365" rx="20" fill="#11192f" stroke="#fff" stroke-opacity=".08"/>
+  <text x="315" y="345" fill="#e2e8f0" font-family="Arial" font-size="18" font-weight="700">Score Distribution</text>
+  <g stroke="#334155" stroke-opacity=".55"><path d="M320 600H790M320 550H790M320 500H790M320 450H790M320 400H790"/></g>
+  <g fill="url(#bar)">
+    <rect x="355" y="540" width="48" height="60" rx="5"/><rect x="430" y="492" width="48" height="108" rx="5"/><rect x="505" y="442" width="48" height="158" rx="5"/><rect x="580" y="392" width="48" height="208" rx="5"/><rect x="655" y="430" width="48" height="170" rx="5"/><rect x="730" y="510" width="48" height="90" rx="5"/>
+  </g>
+  <g fill="#64748b" font-family="Arial" font-size="12"><text x="360" y="623">50</text><text x="435" y="623">60</text><text x="510" y="623">70</text><text x="585" y="623">80</text><text x="660" y="623">90</text><text x="735" y="623">100</text></g>
+  <rect x="860" y="305" width="270" height="365" rx="20" fill="#11192f" stroke="#fff" stroke-opacity=".08"/>
+  <text x="890" y="345" fill="#e2e8f0" font-family="Arial" font-size="18" font-weight="700">Prediction Result</text>
+  <circle cx="995" cy="475" r="82" fill="none" stroke="#1e293b" stroke-width="18"/>
+  <path d="M995 393a82 82 0 1 1-77 108" fill="none" stroke="#22d3ee" stroke-width="18" stroke-linecap="round"/>
+  <text x="954" y="483" fill="#f8fafc" font-family="Arial" font-size="34" font-weight="700">88%</text>
+  <text x="936" y="510" fill="#94a3b8" font-family="Arial" font-size="13">Likely to pass</text>
+  <rect x="896" y="604" width="198" height="38" rx="19" fill="#22d3ee" opacity=".16"/><text x="945" y="629" fill="#67e8f9" font-family="Arial" font-size="14">High confidence</text>
+</svg>

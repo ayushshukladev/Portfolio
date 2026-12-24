@@ -25,5 +25,3 @@ yarn-error.log*
 
 # vercel
 .vercel
-/public/images
-/AGENTS.node_modules
