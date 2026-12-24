@@ -16,7 +16,7 @@
 
 ## 🌐 Live Portfolio
 
-**Explore my portfolio:** https://ayush-shukla-portfolio.netlify.app/
+**Explore my portfolio:** https://portfolio-ayush-shukla.netlify.app/
 
 ---
 
